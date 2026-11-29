@@ -67,7 +67,6 @@
 - [@hagicode/hagilight-starlight](https://github.com/HagiCode-org/hagilight#readme) - Starlight plugin and components for HagiCode documentation
 - [manuscrio-pdf](https://manuscrio.com/docs/frameworks/starlight/) - Export a Starlight build directory to PDF documents offline, with no running server.
 - [@stellayazilim/mcp-starlight](https://github.com/stellayazilim/mcp-starlight#readme) - Give any Astro Starlight docs site an MCP server. Build-time catalog + stdio server over npx — no hosting required, works on GitHub Pages. Locale- and version-aware.
-- [mkdocs-material-to-starlight](https://github.com/sitapix/mkdocs-material-to-starlight#readme) - Migrate MkDocs Material sites to Astro Starlight in one command. Maps pages, plugins, sidebar, redirects, and i18n; reports anything left over with file:line diagnostics.
 - [notion-to-astro](https://github.com/val-town/notion-to-astro) - Convert Notion exports to Astro Starlight docs
 - [ondocs](https://github.com/dgesteves/ondocs) - Add an Ask AI dialog, llms.txt and an MCP endpoint to your docs.
 - [star-warp](https://inox-tools.fryuni.dev/star-warp) - Warp-drive through search results in your documentation.
@@ -233,6 +232,7 @@ Discover beautiful themes for your Starlight documentation:
 - [@yielded/starlight-theme](https://github.com/yielded-dev/site/tree/main/packages/starlight-theme) - Shared Starlight theme, library switcher, link previews, and Markdown helpers for yielded.dev docs.
 - [@openscript-ch/starlight-theme](https://github.com/openscript-ch/starlight-theme) - Starlight theme of openscript Ltd.
 - [@ozzylabs/starlight-theme](https://github.com/ozzy-labs/starlight-theme#readme) - Shared Starlight docs theme
+- [@bogoware/starlight-theme](https://github.com/Bogoware/starlight-theme#readme) - Bogoware brand identity theme for Astro Starlight documentation sites
 - [starlight-theme-apple](https://acsandmann.github.io/starlight-theme-apple/) - An Apple Developer Documentation-inspired theme for Astro Starlight.
 - [starlight-theme-mdbook](https://github.com/2u841r/starlight-theme-mdbook) - Starlight theme that looks and feels like rust-lang's mdBook — layout, chrome, and 4 built-in color schemes plus 2 bonus daisyUI-ported themes.
 - [@multitheftauto/starlight-theme-mtasa](https://github.com/multitheftauto/starlight-theme-mtasa) - Starlight theme for Multi Theft Auto
@@ -245,7 +245,6 @@ Development tools and utilities for Starlight:
 
 - [@ratiu5/starlight-search-cli](https://github.com/RATIU5/webgpu-llm#readme) - Starlight search CLI
 - [starlight-share-actions](https://www.xianmi.co/) - Starlight share plugin: a share menu under the page title (native share, X/Facebook/LINE/Weibo intents, copy link) plus a selection-to-image share card generator for WeChat Moments.
-- [starlight-to-md](https://github.com/FlaviusBurghila/starlight-to-md#readme) - Extract Astro Starlight documentation into clean, LLM-ready Markdown via CLI or browser extension
 
 ## Showcases
 
@@ -340,12 +339,8 @@ Real-world documentation sites built with Starlight:
 - [OctoGuide](https://octo.guide)
 - [OmniPrint Docs](https://omni-byte.com/docs/)
 - [oneRepo](https://onerepo.tools)
-- [Open {re}Source](https://openresource.dev)
 - [Open AI Agents SDK](https://openai.github.io/openai-agents-js/)
 - [Open SaaS Docs](https://docs.opensaas.sh/)
-- [opencode](https://opencode.ai/docs)
-- [openstatus Docs](https://docs.openstatus.dev)
-- [Orbit CSS](https://zumerlab.github.io/orbit-docs/)
 - [OSIRIS JSON Docs](https://docs.osirisjson.org)
 - [PaperMC Docs](https://docs.papermc.io)
 - [Performance-oriented Linux-based OS | aerynOS](https://aerynos.com/)
@@ -356,11 +351,9 @@ Real-world documentation sites built with Starlight:
 - [Pokemon Database](https://pokemon-siace.netlify.app/)
 - [Pulseahead Docs](https://www.pulseahead.com/docs)
 - [QBCore Docs](https://brycerussell.github.io/qbcore-docs/)
-- [QuotesDomain](https://www.quotesdomain.com/)
 - [React Awesome Reveal](https://react-awesome-reveal.morello.dev/)
 - [React Bricks](https://docs.reactbricks.com)
 - [React Native Chart Kit Documentation | React Native Chart Kit](https://chartkit.io/docs/react-native/)
-- [RunsOn](https://runs-on.com)
 - [Saasfly](https://document.saasfly.io/)
 - [Saucer](https://saucer.app)
 - [Scalekit Docs](https://docs.scalekit.com/)
@@ -369,11 +362,9 @@ Real-world documentation sites built with Starlight:
 - [sharp](https://sharp.pixelplumbing.com/)
 - [SiteOne Crawler](https://crawler.siteone.io/?utm_source=starlight-docs)
 - [Some drops of PHP Book](https://drops-of-php.hi-folks.dev/)
-- [Sonar](https://sonar-team.github.io/doc/)
 - [SST Ion](https://ion.sst.dev/)
 - [STACKIT Docs](https://docs.stackit.cloud)
 - [Style Dictionary](https://styledictionary.com/)
-- [Terrateam Docs](https://terrateam.io/docs)
 - [The AHA Stack](https://ahastack.dev/)
 - [The Jotter | Bag of Tricks](https://events-3bg.pages.dev/jotter)
 - [Transcend Binary](https://docs.transcendbinary.co.uk/)
@@ -381,7 +372,6 @@ Real-world documentation sites built with Starlight:
 - [TrueProxies](https://docs.trueproxies.com/)
 - [TutorialKit](https://tutorialkit.dev/)
 - [Vite Deploy](https://vite-deploy.web-runes.dev/)
-- [vlt docs](https://docs.vlt.sh/)
 - [Web Monetization API](https://webmonetization.org/docs/)
 - [Welcome to Angular Challenges](https://angular-challenges.vercel.app/)
 - [Welcome to Better Thermostat | Better Thermostat](https://better-thermostat.org/)
