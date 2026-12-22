@@ -12,8 +12,8 @@
     "url": "https://github.com/trueberryless/awesome-starlight.git"
   },
   "scripts": {
-    "update": "node scripts/update-list.js",
-    "test": "node scripts/update-list.js --dry-run"
+    "check": "tsc --noEmit",
+    "update": "awesome update"
   },
   "keywords": [
     "astro",
@@ -25,9 +25,26 @@
   "license": "MIT",
   "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.33.1",
-    "js-yaml": "^4.1.1",
-    "node-fetch": "^3.3.2"
+    "@astrojs/compiler": "^4.0.0",
+    "awesome-awesome": "^0.1.0",
+    "mdast-util-to-string": "^4.0.0",
+    "remark-frontmatter": "^5.0.0",
+    "remark-mdx": "^3.1.0",
+    "remark-parse": "^11.0.0",
+    "semver": "^7.8.6",
+    "unified": "^11.0.5",
+    "yaml": "^2.9.1"
   },
-  "packageManager": "pnpm@10.10.0"
+  "packageManager": "pnpm@12.6.0",
+  "devDependencies": {
+    "@types/estree": "^1.0.8",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^24.19.5",
+    "@types/semver": "^7.8.0",
+    "mdast-util-mdx-jsx": "^3.2.0",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
 }
