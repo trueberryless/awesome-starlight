@@ -12,7 +12,7 @@
     "url": "https://github.com/trueberryless/awesome-starlight.git"
   },
   "scripts": {
-    "check": "tsc --noEmit",
+    "check": "tsc --noEmit && awesome check --offline",
     "update": "awesome update"
   },
   "keywords": [
