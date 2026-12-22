@@ -1,0 +1,88 @@
+pinned: []
+includes:
+  - url: https://starlight.astro.build/
+    section: recipes/official-docs
+    title: Official Website
+    description: Official Starlight documentation site.
+  - url: https://github.com/withastro/starlight
+    section: recipes/official-docs
+    title: GitHub Repository
+    description: Official Starlight source code.
+  - url: https://i18n.starlight.astro.build/
+    section: recipes/official-docs
+    title: Translation Tracker
+    description: Track progress of pages translated into different languages.
+  - url: https://docs.astro.build/
+    section: recipes/official-docs
+    title: Astro Documentation
+    description: Official Astro framework documentation.
+  - url: https://starlight.astro.build/getting-started/
+    section: recipes/official-docs
+    title: Official Tutorial
+    description: Step-by-step guide to build your first Starlight site.
+  - url: https://docs.astro.build/en/tutorial/0-introduction/
+    section: recipes/official-docs
+    title: Astro Tutorial
+    description: Learn Astro fundamentals.
+  - url: https://docs.astro.build/en/guides/deploy/netlify/
+    section: recipes/official-docs
+    title: Deploy to Netlify
+    description: Deploy your Starlight site to Netlify.
+  - url: https://docs.astro.build/en/guides/deploy/vercel/
+    section: recipes/official-docs
+    title: Deploy to Vercel
+    description: Deploy your Starlight site to Vercel.
+  - url: https://docs.astro.build/en/guides/deploy/github/
+    section: recipes/official-docs
+    title: Deploy to GitHub Pages
+    description: Deploy your Starlight site to GitHub Pages.
+  - url: https://docs.astro.build/en/guides/deploy/cloudflare/
+    section: recipes/official-docs
+    title: Deploy to Cloudflare Pages
+    description: Deploy your Starlight site to Cloudflare Pages.
+  - url: https://starlight.astro.build/guides/css-and-tailwind/
+    section: recipes/official-docs
+    title: CSS & Styling
+    description: Customize the look of your site.
+  - url: https://starlight.astro.build/guides/i18n/
+    section: recipes/official-docs
+    title: Internationalization (i18n)
+    description: Make your docs multilingual.
+  - url: https://starlight.astro.build/guides/sidebar/
+    section: recipes/official-docs
+    title: Sidebar Configuration
+    description: Configure your site's navigation.
+  - url: https://starlight.astro.build/guides/authoring-content/
+    section: recipes/official-docs
+    title: Authoring Content
+    description: Write content in Markdown or MDX.
+  - url: https://starlight.astro.build/guides/components/
+    section: recipes/official-docs
+    title: Custom Components Guide
+    description: Create custom components.
+  - url: https://starlight.astro.build/guides/overriding-components/
+    section: recipes/official-docs
+    title: Overriding Components
+    description: Override built-in components.
+  - url: https://astro.build/chat
+    section: recipes/community
+    title: Astro Discord
+    description: Join the Astro community on Discord.
+  - url: https://github.com/withastro/starlight/discussions
+    section: recipes/community
+    title: GitHub Discussions
+    description: Ask questions and share ideas.
+  - url: https://twitter.com/astrodotbuild
+    section: recipes/community
+    title: Twitter/X
+    description: Follow Astro on Twitter/X.
+  - url: https://starlight.astro.build/resources/community-content/
+    section: recipes/official-docs
+    title: Starlight Tips & Tricks
+    description: Community tutorials and tips.
+  - url: https://astro.build/blog/
+    section: recipes/official-docs
+    title: Astro Blog
+    description: Official Astro blog with Starlight updates.
+rejects: []
+overrides: {}

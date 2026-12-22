@@ -1,0 +1,129 @@
+name: Update
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: update
+
+env:
+  BRANCH: bot/update
+
+jobs:
+  update:
+    name: Update
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      is-unsafe: ${{ steps.update.outputs.code == '2' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+          ref: main
+
+      - name: Setup PNPM
+        uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
+
+      - name: Setup Node
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version-file: .node-version
+          cache: "pnpm"
+
+      # Remembers how much each source returned, to notice one that shrinks.
+      - name: Restore Cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache
+          key: awesome-${{ github.run_id }}
+          restore-keys: awesome-
+
+      - name: Install Dependencies
+        run: pnpm i --frozen-lockfile
+
+      # Exit code 2 stands for an unsafe run.
+      - name: Update
+        id: update
+        run: |
+          code=0
+          pnpm exec awesome update || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          [ "$code" = 0 ] || [ "$code" = 2 ]
+          cat .awesome/report.md >> "$GITHUB_STEP_SUMMARY"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check
+        run: pnpm exec awesome check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit
+        run: |
+          git add README.md CONTRIBUTING.md data/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          { echo "chore: update list"; echo; cat .awesome/report.md; } | git commit -F -
+
+          if [ "$CODE" = 0 ]; then
+            git push origin HEAD:refs/heads/main
+          else
+            git push --force origin "HEAD:refs/heads/$BRANCH"
+          fi
+        env:
+          CODE: ${{ steps.update.outputs.code }}
+
+  pull-request:
+    name: Pull Request
+    needs: update
+    if: needs.update.outputs.is-unsafe == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    outputs:
+      number: ${{ steps.pull-request.outputs.number }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ env.BRANCH }}
+
+      - name: Open or Refresh Pull Request
+        id: pull-request
+        run: |
+          # GitHub limits the body to 65536 characters.
+          git log -1 --format=%b | head -c 60000 > "$RUNNER_TEMP/body.md"
+          gh label create needs-review --color D93F0B --force
+
+          number=$(gh pr list --head "$BRANCH" --base main --json number --jq '.[0].number // empty')
+          if [ -z "$number" ]; then
+            gh pr create --head "$BRANCH" --base main --title "chore: update list" --body-file "$RUNNER_TEMP/body.md"
+            number=$(gh pr view "$BRANCH" --json number --jq .number)
+          else
+            gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md"
+          fi
+          gh api --silent "repos/$GH_REPO/issues/$number/labels" -f "labels[]=needs-review"
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Pull requests opened with the token of a workflow don't start other workflows.
+  review:
+    name: Review
+    needs: pull-request
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ./.github/workflows/review.yaml
+    with:
+      number: ${{ needs.pull-request.outputs.number }}
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
