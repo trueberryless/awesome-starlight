@@ -15,7 +15,7 @@ const SHOWCASE = "docs/src/components/showcase-sites.astro";
 const SITE_URL = "https://starlight.astro.build";
 
 const PAGES = ["community-content", "plugins", "themes"].map(
-  (name) => `${RESOURCES}/${name}.mdx`,
+  (name) => `${RESOURCES}/${name}.mdx`
 );
 /** Components that take their entries as an array, and the attribute it is in. */
 const GRIDS = new Map([
@@ -41,8 +41,8 @@ export const starlightDocs: Source = {
 
     const items = await Promise.all(
       [...files].map(([path, text]) =>
-        path === SHOWCASE ? parseShowcase(text) : parsePage(text),
-      ),
+        path === SHOWCASE ? parseShowcase(text) : parsePage(text)
+      )
     );
 
     return {
@@ -81,7 +81,7 @@ async function parseShowcase(astro: string): Promise<SourceItem[]> {
       const entry = Object.fromEntries(
         node.attributes
           .filter(({ kind }: AttributeNode) => kind === "quoted")
-          .map(({ name, value }: AttributeNode) => [name, value]),
+          .map(({ name, value }: AttributeNode) => [name, value])
       );
       return [toItem(entry, "Showcase")];
     }
@@ -98,12 +98,12 @@ function getEntries({
 }: MdxJsxFlowElement): unknown[] | undefined {
   const named = attributes.filter(
     (attribute): attribute is MdxJsxAttribute =>
-      attribute.type === "mdxJsxAttribute",
+      attribute.type === "mdxJsxAttribute"
   );
   if (name === "LinkCard") {
     return [
       Object.fromEntries(
-        named.map((attribute) => [attribute.name, attribute.value]),
+        named.map((attribute) => [attribute.name, attribute.value])
       ),
     ];
   }
@@ -169,7 +169,7 @@ function evaluateLiteral(node: Expression): unknown {
             ? key.name
             : evaluateLiteral(key as Expression);
         return [name, evaluateLiteral(value as Expression)];
-      }),
+      })
     );
   }
 
