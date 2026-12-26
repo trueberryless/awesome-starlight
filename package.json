@@ -2,7 +2,13 @@
   "name": "awesome-starlight",
   "version": "0.1.0",
   "description": "Automatically curated list of awesome Starlight resources",
-  "type": "module",
+  "keywords": [
+    "astro",
+    "starlight",
+    "documentation",
+    "awesome",
+    "awesome-list"
+  ],
   "homepage": "https://github.com/trueberryless/awesome-starlight",
   "bugs": {
     "url": "https://github.com/trueberryless/awesome-starlight/issues"
@@ -11,19 +17,20 @@
     "type": "git",
     "url": "https://github.com/trueberryless/awesome-starlight.git"
   },
-  "scripts": {
-    "check": "tsc --noEmit && awesome check --offline",
-    "update": "awesome update"
-  },
-  "keywords": [
-    "astro",
-    "starlight",
-    "documentation",
-    "awesome",
-    "awesome-list"
-  ],
   "license": "MIT",
   "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit && awesome check --offline",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "knip": "knip",
+    "lint": "oxlint",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "pnpm build && playwright test",
+    "update": "awesome update"
+  },
   "dependencies": {
     "@astrojs/compiler": "^4.0.0",
     "awesome-awesome": "^0.1.0",
@@ -35,15 +42,22 @@
     "unified": "^11.0.5",
     "yaml": "^2.9.1"
   },
-  "packageManager": "pnpm@12.6.0",
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@types/estree": "^1.0.8",
     "@types/mdast": "^4.0.4",
     "@types/node": "^24.19.5",
     "@types/semver": "^7.8.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "knip": "^6.57.0",
     "mdast-util-mdx-jsx": "^3.2.0",
-    "typescript": "^6.0.3"
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   },
+  "packageManager": "pnpm@12.6.0",
   "engines": {
     "node": ">=24"
   }

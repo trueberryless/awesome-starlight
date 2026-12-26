@@ -10,15 +10,15 @@ const MS_PER_DAY = 86_400_000;
 export function isIncompatible(
   range: string,
   releases: Release[],
-  now: Date,
+  now: Date
 ): boolean {
   if (validRange(range) === null) return false;
 
   const newestFirst = releases.toSorted((a, b) =>
-    rcompare(a.version, b.version),
+    rcompare(a.version, b.version)
   );
   const supported = newestFirst.findIndex(({ version }) =>
-    satisfies(version, range),
+    satisfies(version, range)
   );
   const breaking = newestFirst.at(supported === -1 ? -1 : supported - 1);
   if (supported === 0 || !breaking) return false;

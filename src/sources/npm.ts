@@ -38,7 +38,7 @@ export const npmIncompatible: Source = {
 
 async function discover(
   context: SourceContext,
-  isWanted: boolean,
+  isWanted: boolean
 ): Promise<SourceResult> {
   // Both sources run in the same update.
   const search = searches.get(context.http) ?? findPackages(context);
@@ -72,16 +72,16 @@ async function findPackages(context: SourceContext): Promise<Search> {
 
   const candidates = new Map(
     results.flatMap(({ items }) =>
-      items.map((item) => [item.title ?? "", item] as const),
-    ),
+      items.map((item) => [item.title ?? "", item] as const)
+    )
   );
   const lookups = await Promise.all(
-    [...candidates].map(([name, item]) => findPackage(http, name, item)),
+    [...candidates].map(([name, item]) => findPackage(http, name, item))
   );
   const failures = [
     ...results.flatMap(({ degraded }) => degraded ?? []),
     ...lookups.flatMap((lookup) =>
-      typeof lookup === "string" ? [lookup] : [],
+      typeof lookup === "string" ? [lookup] : []
     ),
   ];
 
@@ -96,7 +96,7 @@ async function findPackages(context: SourceContext): Promise<Search> {
 async function findPackage(
   http: HttpClient,
   name: string,
-  item: SourceItem,
+  item: SourceItem
 ): Promise<Package | string | undefined> {
   const lookup = await readPackument(http, name);
   if (lookup.kind === "gone") return undefined;
@@ -112,12 +112,12 @@ async function findPackage(
 
 async function readPackument(
   http: HttpClient,
-  name: string,
+  name: string
 ): Promise<
   { kind: "ok"; packument: Packument } | Exclude<HttpResult, { kind: "ok" }>
 > {
   const result = await http.request(
-    `${REGISTRY_URL}/${name.replace("/", "%2f")}`,
+    `${REGISTRY_URL}/${name.replace("/", "%2f")}`
   );
 
   return result.kind === "ok"
@@ -166,7 +166,7 @@ function groupDirectories(packages: Package[]) {
 
 function toItem(
   { item, manifest }: Package,
-  directories: Map<string, Set<string>>,
+  directories: Map<string, Set<string>>
 ): SourceItem {
   const { bin, deprecated, peerDependencies = {} } = manifest;
   const repository = getRepository(item);
@@ -181,7 +181,7 @@ function toItem(
   return {
     ...item,
     links: (item.links ?? []).filter(
-      (link) => !GITHUB_REPOSITORY_RE.test(link),
+      (link) => !GITHUB_REPOSITORY_RE.test(link)
     ),
     signals: {
       ...item.signals,
