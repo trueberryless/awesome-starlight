@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["awesome.config.ts"],
+  "ignoreBinaries": ["build"],
+  "ignoreDependencies": ["@axe-core/playwright"]
+}
