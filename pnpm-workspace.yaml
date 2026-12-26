@@ -1,2 +1,13 @@
-minimumReleaseAgeExclude:
-  - awesome-awesome@0.1.0
+allowBuilds:
+  "@parcel/watcher": false
+  "@tailwindcss/oxide": false
+  canvas: false
+  esbuild: false
+  sharp: true
+  unrs-resolver: false
+
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 43200
+# Releases have no provenance after 1.5.2, so `no-downgrade` flags every recent version.
+trustPolicyExclude:
+  - "@netlify/serverless-functions-api"
