@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@astrojs/compiler": "^4.0.0",
-    "awesome-awesome": "^0.1.0",
+    "awesome-awesome": "^0.1.4",
     "mdast-util-to-string": "^4.0.0",
     "remark-frontmatter": "^5.0.0",
     "remark-mdx": "^3.1.0",

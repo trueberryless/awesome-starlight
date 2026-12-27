@@ -189,8 +189,8 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0
       awesome-awesome:
-        specifier: ^0.1.0
-        version: 0.1.0(supports-color@7.2.0)
+        specifier: ^0.1.4
+        version: 0.1.4(supports-color@7.2.0)
       mdast-util-to-string:
         specifier: ^4.0.0
         version: 4.0.0
@@ -481,8 +481,8 @@ packages:
   assert-valid-glob-opts@1.0.0:
     resolution: {integrity: sha512-/mttty5Xh7wE4o7ttKaUpBJl0l04xWe3y6muy1j27gyzSsnceK0AYU9owPtUoL9z8+9hnPxztmuhdFZ7jRoyWw==}
 
-  awesome-awesome@0.1.0:
-    resolution: {integrity: sha512-sEbVxKtOxSuDlk5/SRq9a9gQK0XeETF1iMGTjOJJsk2+WsNYDig2mJEZ7MNsNlZPNmngxGKxpnEUZyN24+XpBw==}
+  awesome-awesome@0.1.4:
+    resolution: {integrity: sha512-TXflJXi4QojMQmbpHdBwsSpJqKUCGth/leT4dUGi2iv/JjZvtX2kmBZp3MClPy3hzJpSgvL9ZyyPkG4IY/pdHQ==}
     engines: {node: '>=24'}
     hasBin: true
 
@@ -1744,7 +1744,7 @@ snapshots:
       glob-option-error: 1.0.0
       validate-glob-opts: 1.0.2
 
-  awesome-awesome@0.1.0(supports-color@7.2.0):
+  awesome-awesome@0.1.4(supports-color@7.2.0):
     dependencies:
       awesome-lint: 2.3.0(supports-color@7.2.0)
       github-slugger: 2.0.0
