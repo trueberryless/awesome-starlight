@@ -1,6 +1,7 @@
 {
   "name": "awesome-starlight",
   "version": "0.1.0",
+  "private": true,
   "description": "Automatically curated list of awesome Starlight resources",
   "keywords": [
     "astro",
