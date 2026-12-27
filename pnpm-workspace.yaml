@@ -11,3 +11,5 @@ trustPolicyIgnoreAfter: 43200
 # Releases have no provenance after 1.5.2, so `no-downgrade` flags every recent version.
 trustPolicyExclude:
   - "@netlify/serverless-functions-api"
+minimumReleaseAgeExclude:
+  - awesome-awesome
