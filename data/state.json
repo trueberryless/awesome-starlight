@@ -30,9 +30,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -236,9 +237,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -271,9 +273,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -327,9 +330,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -382,9 +386,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -418,9 +423,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -451,9 +457,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -521,15 +528,16 @@
       "url:github.com/0xbigboss/starlight-llms-txt"
     ],
     "title": "@0xbigboss/starlight-llms-txt",
-    "url": "https://github.com/0xBigBoss/starlight-llms-txt",
+    "url": "https://github.com/alleneubank/starlight-llms-txt",
     "description": "Generate llms.txt files to train large language models on your Starlight documentation website.",
     "section": "plugins/ai",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -565,9 +573,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -623,9 +632,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -636,18 +646,19 @@
       "url:github.com/f5-sales-demo/docs-theme",
       "url:github.com/f5xc-salesdemos/docs-theme"
     ],
-    "title": "@f5-sales-demo/docs-theme",
+    "title": "docs-theme",
     "url": "https://github.com/f5-sales-demo/docs-theme",
-    "description": "F5 Distributed Cloud branded Starlight documentation theme.",
+    "description": "",
     "section": "themes",
     "flags": [
       "cli",
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -663,9 +674,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -771,9 +783,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -864,9 +877,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -901,9 +915,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -958,9 +973,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1059,14 +1075,15 @@
     ],
     "title": "@stainless-api/docs",
     "url": "https://github.com/stainless/docs-platform",
-    "description": "",
+    "description": "REST API, SDK, and narrative docs that automatically stay in sync with your actual API. Built on Astro.",
     "section": "plugins/more",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1099,9 +1116,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1148,15 +1166,16 @@
       "url:github.com/edithatogo/starlight-polyglot"
     ],
     "title": "starlight-polyglot",
-    "url": "https://github.com/edithatogo/starlight-polyglot",
+    "url": "https://github.com/edithatogo/astro-polyglot",
     "description": "Starlight plugin to generate documentation from any programming language using its native toolchain.",
     "section": "plugins/api",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1211,9 +1230,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1263,9 +1283,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1341,9 +1362,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1353,15 +1375,16 @@
       "url:github.com/tinyrack-net/themes"
     ],
     "title": "@tinyrack/themes",
-    "url": "https://github.com/tinyrack-net/themes",
+    "url": "https://github.com/tinyrack-net/design",
     "description": "Design-system tokens and theme adapters for Mantine, daisyUI, Tailwind CSS, and Astro Starlight.",
     "section": "plugins/more",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1453,9 +1476,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1508,9 +1532,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1526,9 +1551,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1670,9 +1696,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1703,9 +1730,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1742,9 +1770,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1761,9 +1790,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1781,9 +1811,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1800,9 +1831,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1853,9 +1885,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1871,9 +1904,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1890,9 +1924,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -1909,9 +1944,29 @@
       "incompatible",
       "npm"
     ],
+    "status": "listed",
+    "since": {
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "gh:1344736693",
+    "aliases": [
+      "npm:@freva-org/waterpark"
+    ],
+    "title": "@freva-org/waterpark",
+    "url": "https://github.com/freva-org/waterpark",
+    "description": "A website for climate data on S3: an Astro integration on top of Starlight, with dataset tree, STAC Browser and Data Browser.",
+    "section": "plugins/more",
+    "flags": [
+      "cli",
+      "incompatible",
+      "npm"
+    ],
     "status": "candidate",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -2010,9 +2065,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2047,9 +2103,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2098,9 +2155,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2117,9 +2175,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2136,9 +2195,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2191,9 +2251,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2235,6 +2296,26 @@
     }
   },
   {
+    "id": "gh:1389253229",
+    "aliases": [
+      "npm:starlight-theme-large-print",
+      "url:github.com/xianmi-lib/starlight-theme-large-print",
+      "url:xianmi.co/starlight"
+    ],
+    "title": "Large Print",
+    "url": "https://xianmi.co/starlight",
+    "description": "Elder-friendly reading theme: large serif type, a reader font-size control, warm dark mode, and optional self-hosted CJK webfonts.",
+    "section": "themes",
+    "flags": [
+      "docs",
+      "npm"
+    ],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
     "id": "gh:1391173157",
     "aliases": [
       "npm:@hagicode/hagilight-starlight",
@@ -2266,9 +2347,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2278,15 +2360,16 @@
       "url:github.com/trueberryless-org/starlight-compass"
     ],
     "title": "starlight-compass",
-    "url": "https://github.com/trueberryless-org/starlight-compass",
+    "url": "https://github.com/trueberryless/starlight-compass",
     "description": "Starlight plugin to review your documentation with typed AI decisions.",
     "section": "plugins/ai",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2322,9 +2405,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2342,9 +2426,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2373,15 +2458,16 @@
     ],
     "title": "upcontent",
     "url": "https://github.com/lumamontes/upcontent",
-    "description": "",
+    "description": "Build beautiful, searchable documentation portals with Astro and Starlight from the Markdown repository you already have.",
     "section": "tools",
     "flags": [
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2437,9 +2523,30 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "gh:1411527307",
+    "aliases": [
+      "npm:starlight-ai-actions",
+      "url:github.com/xianmi-lib/starlight-ai-actions",
+      "url:xianmi.co/starlight-ai-actions"
+    ],
+    "title": "starlight-ai-actions",
+    "url": "https://xianmi.co/starlight-ai-actions",
+    "description": "Add a Markdown tools menu and AI-discussion buttons under each page title, with a paste-prompt dialog for chatbots without URL prefill.",
+    "section": "plugins/ai",
+    "flags": [
+      "docs",
+      "npm"
+    ],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
     }
   },
   {
@@ -2456,9 +2563,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2493,9 +2601,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2550,9 +2659,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2568,9 +2678,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2626,9 +2737,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2663,9 +2775,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2675,16 +2788,17 @@
       "url:github.com/danielroe/diglot"
     ],
     "title": "@diglot/starlight",
-    "url": "https://github.com/danielroe/diglot",
+    "url": "https://github.com/made-in-common/diglot",
     "description": "Plugin for diglot translations.",
     "section": "plugins/i18n",
     "flags": [
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2700,9 +2814,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2719,9 +2834,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2738,9 +2854,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2763,6 +2880,26 @@
     }
   },
   {
+    "id": "gh:1450791183",
+    "aliases": [
+      "gh:1481262411",
+      "npm:@nyxwire/starlight",
+      "npm:@static-bloom/starlight",
+      "url:github.com/fmauneko/nyxwire"
+    ],
+    "title": "static-bloom",
+    "url": "https://github.com/fmauNeko/static-bloom",
+    "description": "Neon design system for OPEN//77 servers: palette, plain CSS, Tailwind v4 theme, Vue 3 components, Astro and Starlight.",
+    "section": "themes",
+    "flags": [
+      "npm"
+    ],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-22"
+    }
+  },
+  {
     "id": "gh:1452858708",
     "aliases": [
       "npm:@elcoosp/docs-toolkit",
@@ -2776,9 +2913,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2794,9 +2932,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2830,9 +2969,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2848,9 +2988,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2904,9 +3045,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -2996,9 +3138,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3014,9 +3157,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3033,9 +3177,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3052,9 +3197,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3070,9 +3216,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3089,9 +3236,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3107,9 +3255,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3126,9 +3275,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3164,9 +3314,10 @@
       "npm",
       "template"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3201,9 +3352,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3219,24 +3371,6 @@
     "section": "themes",
     "flags": [
       "docs",
-      "npm"
-    ],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "gh:1481262411",
-    "aliases": [
-      "npm:@nyxwire/starlight",
-      "url:github.com/fmauneko/nyxwire"
-    ],
-    "title": "@nyxwire/starlight",
-    "url": "https://github.com/fmauNeko/nyxwire",
-    "description": "Nyxwire's Starlight theme: every docs surface, the code blocks and the flavor switch in Nyxwire's identity.",
-    "section": "themes",
-    "flags": [
       "npm"
     ],
     "status": "listed",
@@ -3312,9 +3446,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3331,9 +3466,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3370,9 +3506,29 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "gh:1495671807",
+    "aliases": [
+      "gh:1495671807/packages/starlight-mermaid",
+      "npm:@merfolk-js/starlight-mermaid"
+    ],
+    "title": "@merfolk-js/starlight-mermaid",
+    "url": "https://github.com/merfolk-js/mermaid-kit",
+    "description": "Turn Mermaid code blocks into themed diagrams with captions, an enlarged view and highlighted source.",
+    "section": "plugins/media",
+    "flags": [
+      "docs",
+      "npm"
+    ],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3389,9 +3545,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3429,6 +3586,38 @@
     "status": "candidate",
     "since": {
       "candidate": "2026-12-22"
+    }
+  },
+  {
+    "id": "gh:1507928899",
+    "aliases": [],
+    "title": "starlight-plandalf",
+    "url": "https://github.com/plandalf/starlight-plandalf",
+    "description": "Add a Plandalf buy button, an embedded checkout or a deadline timer to MDX and Markdoc pages.",
+    "section": "plugins/more",
+    "flags": [
+      "docs"
+    ],
+    "status": "listed",
+    "since": {
+      "listed": "2026-12-28"
+    }
+  },
+  {
+    "id": "gh:1513644150",
+    "aliases": [
+      "npm:astro-lookbooklet"
+    ],
+    "title": "astro-lookbooklet",
+    "url": "https://github.com/jasonworden/lookbooklet",
+    "description": "A style guide page for Astro and Starlight sites: your real components, in your light and dark themes side by side.",
+    "section": "plugins/more",
+    "flags": [
+      "npm"
+    ],
+    "status": "candidate",
+    "since": {
+      "candidate": "2026-12-28"
     }
   },
   {
@@ -3475,16 +3664,17 @@
       "npm:@simonhyll/starlight-glossary",
       "url:github.com/simonhyll/simonhyll"
     ],
-    "title": "@simonhyll/starlight-enhanced",
+    "title": "simonhyll",
     "url": "https://github.com/simonhyll/simonhyll",
-    "description": "A set of basic configurations and components for Starlight.",
+    "description": "Simon says: make something amazing!",
     "section": "plugins/content",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3587,9 +3777,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3791,9 +3982,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -3882,9 +4074,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4126,15 +4319,16 @@
       "url:github.com/jojokcreator/nutshell-plugin"
     ],
     "title": "starlight-nutshell",
-    "url": "https://github.com/jojokcreator/nutshell-plugin",
+    "url": "https://github.com/J-Klakus/nutshell-plugin",
     "description": "Make expandable explanations using nutshell.js.",
     "section": "plugins/more",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4230,9 +4424,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4283,9 +4478,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4340,9 +4536,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4530,9 +4727,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4685,9 +4883,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4868,14 +5067,15 @@
     "aliases": [],
     "title": "@crispkit/ui",
     "url": "https://npmx.dev/package/@crispkit/ui",
-    "description": "The CRISP frame as components: two headers, one footer, the two controls and the knowledge base's navigation — structure and behaviour, with the brand in…",
+    "description": "The CRISP frame as components: three headers, one footer, the two controls and the knowledge base's navigation — structure and behaviour, with the brand in…",
     "section": "plugins/more",
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4903,9 +5103,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4919,9 +5120,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4934,9 +5136,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -4949,9 +5152,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5040,9 +5244,10 @@
       "cli",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5147,28 +5352,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
-    "since": {
-      "candidate": "2026-12-22"
-    }
-  },
-  {
-    "id": "npm:starlight-ai-actions",
-    "aliases": [
-      "url:github.com/xianmi-lib/starlight-ai-actions",
-      "url:xianmi.co/starlight-ai-actions"
-    ],
-    "title": "starlight-ai-actions",
-    "url": "https://xianmi.co/starlight-ai-actions",
-    "description": "Add a Markdown tools menu and AI-discussion buttons under each page title, with a paste-prompt dialog for chatbots without URL prefill.",
-    "section": "plugins/ai",
-    "flags": [
-      "docs",
-      "npm"
-    ],
     "status": "listed",
     "since": {
-      "listed": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5182,9 +5369,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5197,9 +5385,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5212,9 +5401,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5227,9 +5417,10 @@
     "flags": [
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5252,25 +5443,6 @@
     }
   },
   {
-    "id": "npm:starlight-theme-large-print",
-    "aliases": [
-      "url:github.com/xianmi-lib/starlight-theme-large-print",
-      "url:xianmi.co/starlight"
-    ],
-    "title": "Large Print",
-    "url": "https://xianmi.co/starlight",
-    "description": "Elder-friendly reading theme: large serif type, a reader font-size control, warm dark mode, and optional self-hosted CJK webfonts.",
-    "section": "themes",
-    "flags": [
-      "docs",
-      "npm"
-    ],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
     "id": "npm:starlight-theme-template",
     "aliases": [],
     "title": "starlight-theme-template",
@@ -5281,9 +5453,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5297,9 +5470,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {
@@ -5313,9 +5487,10 @@
       "incompatible",
       "npm"
     ],
-    "status": "candidate",
+    "status": "listed",
     "since": {
-      "candidate": "2026-12-22"
+      "candidate": "2026-12-22",
+      "listed": "2026-12-28"
     }
   },
   {

@@ -12,22 +12,23 @@ This list is automatically updated every week with the latest plugins, themes, t
 ## Contents
 
 - [Official plugins](#official-plugins) (1)
-- [Plugins](#plugins) (107)
-  - [Search](#search) (6)
-  - [i18n](#i18n) (2)
-  - [Navigation & sidebar](#navigation--sidebar) (14)
-  - [Content & components](#content--components) (19)
-  - [Code](#code) (2)
-  - [Diagrams & media](#diagrams--media) (3)
+- [Plugins](#plugins) (184)
+  - [Search](#search) (8)
+  - [i18n](#i18n) (3)
+  - [Navigation & sidebar](#navigation--sidebar) (16)
+  - [Content & components](#content--components) (25)
+  - [Code](#code) (5)
+  - [Diagrams & media](#diagrams--media) (9)
   - [SEO & feeds](#seo--feeds) (2)
-  - [Blog & changelog](#blog--changelog) (2)
-  - [API & OpenAPI](#api--openapi) (9)
-  - [Quality & validation](#quality--validation) (3)
-  - [AI & llms.txt](#ai--llmstxt) (21)
-  - [Analytics](#analytics) (2)
-  - [More plugins](#more-plugins) (22)
-- [Themes](#themes) (41)
-- [Tools & integrations](#tools--integrations) (23)
+  - [Blog & changelog](#blog--changelog) (3)
+  - [API & OpenAPI](#api--openapi) (15)
+  - [Quality & validation](#quality--validation) (4)
+  - [AI & llms.txt](#ai--llmstxt) (28)
+  - [Analytics](#analytics) (5)
+  - [Deployment](#deployment) (3)
+  - [More plugins](#more-plugins) (58)
+- [Themes](#themes) (57)
+- [Tools & integrations](#tools--integrations) (33)
 - [Showcase](#showcase) (422)
 - [Recipes & guides](#recipes--guides) (46)
   - [Official documentation](#official-documentation) (18)
@@ -47,12 +48,15 @@ This list is automatically updated every week with the latest plugins, themes, t
 - [@astrojs/starlight-docsearch](https://github.com/withastro/starlight/tree/HEAD/packages/docsearch) - Algolia DocSearch plugin for the Starlight documentation theme for Astro.
 - [starlight-docsearch-turbopuffer](https://github.com/bramdeba/starlight-docsearch-turbopuffer) - Hybrid (semantic + keyword) search for Starlight, powered by turbopuffer and the DocSearch modal.
 - [starlight-docsearch-typesense](https://github.com/typesense/starlight-docsearch-typesense) - A Typesense-powered alternative to the official Algolia DocSearch plugin. 📘
+- [@zbsearch/plugin-starlight](https://github.com/micheleriva/zbsearch) - Make ZBSearch the search engine of your Astro Starlight site.
+- [@inox-tools/star-warp](https://github.com/Fryuni/inox-tools) - Warp-drive search for Astro sites using Pagefind. ⚠️
 - [star-warp](https://inox-tools.fryuni.dev/star-warp) - Warp-drive through search results in your documentation. 📘
 - [starlight-telescope](https://frostybee.github.io/starlight-telescope) - Quickly navigate to any page in your Starlight docs with fuzzy search and keyboard-first navigation. 📘
 
 ### i18n
 
 - [@hagicode/hagilight-starlight](https://github.com/HagiCode-org/hagilight) - Starlight plugin and components for HagiCode documentation. ⚠️
+- [@diglot/starlight](https://github.com/made-in-common/diglot) - Plugin for diglot translations. ⚠️
 - [@lunariajs/starlight](https://github.com/lunariajs/lunaria) - Lunaria integration for the Starlight documentation theme for Astro.
 
 ### Navigation & sidebar
@@ -64,6 +68,8 @@ This list is automatically updated every week with the latest plugins, themes, t
 - [starlight-cooler-credit](https://github.com/trueberryless/starlight-cooler-credit) - Add a nice credit to Starlight or Astro at the bottom of the table of contents. 📘
 - [starlight-custom-navigation](https://frostybee.github.io/starlight-custom-navigation) - Add side navigation strips, floating buttons, keyboard shortcuts, and swipe gestures for moving between pages. 📘
 - [starlight-group-pages](https://github.com/trueberryless/starlight-group-pages) - Insert new routes or append content to index.mdx pages in every folder so that users can get an overview. 📘
+- [@f5-sales-demo/starlight-mega-menu](https://npmx.dev/package/@f5-sales-demo/starlight-mega-menu) - A mega-menu navigation plugin for Astro Starlight with i18n support.
+- [starlight-mega-menu](https://npmx.dev/package/starlight-mega-menu) - A mega-menu navigation plugin for Astro Starlight.
 - [starlight-scroll-to-top](https://github.com/frostybee/starlight-scroll-to-top) - Add a scroll-to-top button to your documentation site. 📘
 - [starlight-sidebar](https://github.com/zakarialaoui10/starlight-sidebar) - A lightweight utility for building deeply nested, multilingual Starlight sidebars from a simple, declarative structure.
 - [starlight-sidebar-swipe](https://github.com/trueberryless/starlight-sidebar-swipe) - Make the left sidebar swipeable on mobile devices like Discord Mobile. 📘
@@ -76,12 +82,16 @@ This list is automatically updated every week with the latest plugins, themes, t
 
 - [starlight-annotations](https://github.com/alessandroros/starlight-annotations) - Let readers highlight text and leave notes, committed to your GitHub, GitLab or Gitea repository. 📘
 - [starlight-announcement](https://frostybee.github.io/starlight-announcement) - Add enhanced announcement banners with dismissibility, variants, scheduling, and page targeting for your Starlight docs. 📘
+- [@rxova/astro-ui](https://github.com/rxova/rxova-website) - Astro components, Starlight preset and shared chrome for rxova.dev.
 - [cudoc-starlight](https://github.com/cudoment/cudoc) - Cudoc for Starlight: embed a section of one document in another, kept in step with its source, and write merged table cells, lists inside cells and variables…
 - [starlight-diff](https://github.com/Ryuta1005/starlight-diff) - Show inline Git diffs in your documentation and highlight added, modified, and deleted pages in the sidebar. 📘
 - [starlight-digital-garden](https://github.com/stereobooster/astro-digital-garden/tree/HEAD/packages/starlight-digital-garden) - Digital garden for starlight.
+- [@real-life/docs-kit](https://github.com/real-life-org/meta) - Shared kit for the Starlight documentation sites of the Real Life family. First module: a glossary with term popovers, fed by each project's SKOS term register. ⚠️
 - [@entro314labs/starlight-document-converter](https://github.com/entro314-labs/starlight-document-converter) - A document converter for Astro Starlight that transforms various document formats into Starlight-compatible Markdown with proper frontmatter. ⚠️
+- [@dontfeedmachines/fieldkit](https://npmx.dev/package/@dontfeedmachines/fieldkit) - The full DFM field kit: Astro components, web components, typescript libraries, build helpers, and every pouch of themes, starters, plugins and fonts.
 - [starlight-giscus](https://github.com/dragomano/starlight-giscus) - Add Giscus comments to your docs site. 📘
 - [starlight-github-alerts](https://github.com/HiDeoo/starlight-github-alerts) - Render GitHub alerts as Starlight asides. 📘
+- [starlight-glossary](https://github.com/fengyiqicoder/starlight-glossary) - Glossary for Starlight docs: terms from one list get a tooltip with their definition wherever they appear, plus a generated glossary page. Free, no account, no…
 - [starlight-heading-badges](https://github.com/HiDeoo/starlight-heading-badges) - Add badges to your Markdown and MDX headings. 📘
 - [starlight-katex](https://github.com/stereobooster/astro-digital-garden/tree/HEAD/packages/starlight-katex) - Starlight plugin for Katex.
 - [starlight-kbd](https://github.com/HiDeoo/starlight-kbd) - Document keyboard shortcuts with ease. 📘
@@ -92,16 +102,27 @@ This list is automatically updated every week with the latest plugins, themes, t
 - [@trueberryless/starlight-plugins-docs-components](https://github.com/trueberryless/starlight-plugins-docs-components) - Starlight plugin to add a set of opinionated components and resource pages used in trueberryless's Starlight plugins documentations.
 - [starlight-quiz](https://github.com/ewels/starlight-quiz) - Interactive quizzes for Astro and Starlight, authored in markdown with full progress tracking. 📘
 - [starlight-recipes](https://github.com/trueberryless/starlight-recipes) - Starlight plugin to create a recipe website. 📘
+- [rehype-gfm-components](https://github.com/claylo/rehype-gfm-components) - Rehype plugin that transforms GFM conventions into rich documentation components.
+- [simonhyll](https://github.com/simonhyll/simonhyll) - Simon says: make something amazing!
 - [starlight-static-glossary](https://github.com/ElfenB/starlight-static-glossary) - Add an automatic glossary to your page. 📘
 
 ### Code
 
 - [starlight-codeblock-fullscreen](https://github.com/frostybee/starlight-codeblock-fullscreen) - Add fullscreen toggle functionality to Expressive Code blocks in your documentation. 📘
 - [starlight-codeblocks](https://ewels.github.io/starlight-codeblocks) - Add focus, annotations, API links, runnable examples, and more to Expressive Code blocks. 📘
+- [starlight-copy-inline-code](https://github.com/rightstack/starlight-copy-inline-code) - A Starlight plugin that adds copy buttons to inline code elements.
+- [expressive-code-fullscreen](https://github.com/frostybee/expressive-code-fullscreen) - Add fullscreen functionality to codeblocks in your documentation website.
+- [expressive-code-language-badge](https://github.com/frostybee/expressive-code-language-badge) - Add language badge to Expressive Code codeblocks in your Astro site.
 
 ### Diagrams & media
 
+- [astro-image-zoom](https://github.com/antoniohg/astro-image-zoom) - Medium-style image zoom for Astro: accessible, animated from the page, with swipeable galleries.
+- [@mano8/astro-media-m8](https://github.com/mano8/astro-media-m8) - Astro integration and headless client for media-service-m8. ⚠️
+- [@purview-dev/astroc4](https://github.com/purview-dev/astroc4) - Interactive LikeC4 architecture diagrams for Astro and Starlight: , \`\`\`likec4 fences, and LikeC4 syntax highlighting derived from the live Langium grammar.
+- [@pasqal-io/starlight-client-mermaid](https://github.com/pasqal-io/starlight-client-mermaid) - Client-side support for Mermaid diagrams in Starlight.
 - [starlight-image-zoom](https://github.com/HiDeoo/starlight-image-zoom) - Add zoom capabilities to your documentation images. 📘 ⚠️
+- [@merfolk-js/starlight-mermaid](https://github.com/merfolk-js/mermaid-kit) - Turn Mermaid code blocks into themed diagrams with captions, an enlarged view and highlighted source. 📘
+- [oxiquill](https://github.com/kakune/oxiquill) - Interactive Astro/Starlight notes with Rust, Python, math, Mermaid, WebAssembly, and Pyodide. ⚠️
 - [starlight-pele](https://github.com/t128n/pele-x) - Starlight plugin that renders Mermaid fences to themeable SVG with Pele. ⚠️
 - [starlight-videos](https://github.com/HiDeoo/starlight-videos) - Enhance your documentation with video guides and courses. 📘
 
@@ -113,16 +134,23 @@ This list is automatically updated every week with the latest plugins, themes, t
 ### Blog & changelog
 
 - [starlight-blog](https://github.com/HiDeoo/starlight-blog) - Add a blog to your documentation site. 📘
+- [starlight-changelog](https://github.com/leowilkin/starlight-changelog) - Starlight plugin to add a blog to your documentation.
 - [starlight-changelogs](https://github.com/HiDeoo/starlight-changelogs) - Display changelogs alongside your project documentation. 📘
 
 ### API & OpenAPI
 
 - [@gesslar/starlight-class-browser](https://github.com/gesslar/starlight-class-browser) - Swagger-style API documentation component set that renders class, method, property, and type documentation with theme-aware syntax highlighting — all in the… 📘
 - [@gesslar/starlight-class-browser](https://starlight-class-browser.gesslar.dev) - A class browser for starlight/astro-based things.
+- [starlight-dbt](https://github.com/walter9388/starlight-dbt) - A Starlight plugin for dbt docs integration.
+- [@bhodgson/docs](https://github.com/bhodgs/design-system) - Sites for Ben Hodgson's projects: Starlight in the design system, with an API reference generated from a package's source.
 - [starlight-fsharp-literate](https://github.com/MangelMaxime/starlight-fsharp-literate) - F# Literate (.fsx) file support for Astro Starlight.
+- [starlight-fsharp-oracle](https://github.com/MangelMaxime/starlight-fsharp-oracle) - Reads the binaries. Sees the truth. Writes the docs. 🔮.
 - [starlight-luau](https://github.com/Braden1996/starlight-luau) - A Starlight plugin that generates an API reference from Luau types: no doc comments needed.
 - [starlight-openapi](https://github.com/HiDeoo/starlight-openapi) - Create documentation pages from OpenAPI/Swagger specifications. 📘
+- [starlight-openapi-rapidoc](https://github.com/jeffdrumgod/starlight-openapi-rapidoc) - Starlight plugin to generate documentation from OpenAPI/Swagger specifications + RapiDoc..
+- [starlight-polyglot](https://github.com/edithatogo/astro-polyglot) - Starlight plugin to generate documentation from any programming language using its native toolchain.
 - [starlight-pydocs](https://github.com/ewels/starlight-pydocs) - Automated Python API docs for Astro and Starlight, using static analysis. 📘
+- [starlight-rustdoc](https://github.com/sksat/orts) - Astro / Starlight integration that generates documentation pages from rustdoc JSON output.
 - [@rapidoc/starlight](https://github.com/rapi-doc/RapiDoc/tree/HEAD/packages/rapidoc-starlight) - Add OpenAPI reference pages rendered by RapiDoc to your docs site. 📘
 - [@scalar/starlight](https://github.com/scalar/scalar) - Scalar API Reference plugin for Astro Starlight.
 - [starlight-typedoc](https://github.com/HiDeoo/starlight-typedoc) - Generate Starlight pages from TypeScript using TypeDoc. 📘
@@ -130,6 +158,7 @@ This list is automatically updated every week with the latest plugins, themes, t
 ### Quality & validation
 
 - [starlight-cannoli-plugins](https://github.com/OccasionalCoderByTrade/astro-starlight-plugins) - Starlight plugins for automatic sidebar generation and link validation.
+- [@ohos-ports/starlight-links-validator](https://github.com/ohos-ports/ohos-ports) - Starlight plugin to validate internal links.
 - [starlight-links-validator](https://github.com/HiDeoo/starlight-links-validator) - Check for broken links in your Starlight pages. 📘
 - [starlight-pr-review](https://github.com/khalidabuhakmeh/starlight-pr-review) - Review documentation pull requests on the rendered Starlight site, in dev, and sync comments and suggestions into your own GitHub pending review.
 
@@ -141,13 +170,20 @@ This list is automatically updated every week with the latest plugins, themes, t
 - [starlight-ai-chatbot](https://github.com/asyntai/starlight-ai-chatbot) - Add an AI chat assistant that answers reader questions from your docs, in 80+ languages, powered by Asyntai. 📘
 - [astro-aeo](https://github.com/ZAAI-com/Astro-AEO) - AEO, AI search, and GEO for Starlight: make your docs easy for AI answer engines to read. 📘
 - [starlight-biel](https://github.com/TechDocsStudio/starlight-biel) - Add an Ask AI chatbot that answers from your content, powered by Biel.ai. 📘
+- [starlight-compass](https://github.com/trueberryless/starlight-compass) - Starlight plugin to review your documentation with typed AI decisions.
+- [@hugomrdias/docs](https://github.com/hugomrdias/iso-repo) - Starlight plugins for TypeScript documentation and AI chat integration.
 - [starlight-llm-actions](https://github.com/holdenhewett/starlight-llm-actions) - Starlight plugin: Page Actions dropdown with Copy/View/PDF and Open-in-LLM buttons (ChatGPT, Claude, Gemini, Perplexity, T3 Chat, Cursor, Copilot).
 - [starlight-llm-button](https://github.com/dtechvision/starlight-llm-button) - Add a copy to llm button to Starlight or Astro at the top of Table of Contents.
 - [@wave-rf/starlight-llm-tools](https://github.com/Wave-RF/starlight-llm-tools) - Starlight plugin that adds LLM-friendly tooling to your docs site: per-page .md twins with navigation headers, llms.txt / llms-full.txt / llms-small.txt…
+- [starlight-llms-markdown](https://npmx.dev/package/starlight-llms-markdown) - Starlight plugin that generates llms.txt and a markdown copy of every page, following llmstxt.org.
+- [@tigorhutasuhut/starlight-llms-tree](https://github.com/tigorlazuardi/starlight-llms-tree) - Generate recursive llms.txt indexes and Markdown endpoints for static Starlight sites. ⚠️
+- [@rttnd/starlight-llms-txt](https://github.com/Rettend/starlight-llms-txt) - Generate llms.txt files to train large language models on your Starlight documentation website.
+- [@0xbigboss/starlight-llms-txt](https://github.com/alleneubank/starlight-llms-txt) - Generate llms.txt files to train large language models on your Starlight documentation website.
 - [@f5-sales-demo/starlight-llms-txt](https://github.com/f5-sales-demo/starlight-llms-txt) - Generate llms.txt files to train large language models on your Starlight documentation website. ⚠️
 - [@hey-api/starlight-llms-txt](https://github.com/hey-api/starlight-llms-txt) - Generate llms.txt files to train large language models on your Starlight documentation website.
 - [starlight-llms-txt](https://github.com/delucis/starlight-llms-txt) - Add llms.txt to your documentation site based on llmstxt.org. 📘
 - [starlight-mcp](https://github.com/bkspace/starlight-mcp) - Give your Astro or Starlight docs site an MCP server — search_docs, get_doc and list_docs over stateless streamable HTTP. Astro integration, pure fetch…
+- [mcp-site-platform](https://npmx.dev/package/mcp-site-platform) - A thin Starlight integration for neutral MCP documentation sites. ⚠️
 - [@stellayazilim/mcp-starlight](https://github.com/stellayazilim/mcp-starlight) - Give any Astro Starlight docs site an MCP server. Build-time catalog + stdio server over npx — no hosting required, works on GitHub Pages. Locale- and…
 - [starlight-md-txt](https://github.com/max-ostapenko/starlight-md-txt) - Expose your Starlight documentation pages as raw, agent-friendly Markdown at .md.txt URLs. 📘
 - [ondocs](https://github.com/dgesteves/ondocs) - Add an Ask AI dialog, llms.txt and an MCP endpoint to your docs. 📘
@@ -159,30 +195,75 @@ This list is automatically updated every week with the latest plugins, themes, t
 
 ### Analytics
 
+- [@codeworkslabs/astro-analytics](https://github.com/CodeWorksLabs/astro-analytics) - Multi-provider analytics for Astro and Starlight, with custom events and runtime consent controls.
 - [starlight-gtm](https://github.com/jbend/starlight-gtm) - Starlight plugin for Google Tag Manager.
+- [@rhizomatics/hq-stats](https://github.com/rhizomatics/hq-stats) - Usage stats for open source projects across the channels they publish to (PyPI, npm, GHCR, HACS, Home Assistant analytics, GitHub traffic, GoatCounter page…
+- [starlight-page-feedback](https://github.com/fengyiqicoder/starlight-page-feedback) - "Was this page helpful?" for Starlight docs. Votes go to the analytics you already run (Plausible, Umami, GA, PostHog, Fathom) or your endpoint; a "No" can…
 - [starlight-plausible](https://github.com/jakebellacera/starlight-plausible) - Plausible plugin for Astro Starlight.
+
+### Deployment
+
+- [@ehven/starlight-area-cloudflare-access-controller](https://github.com/ehven-consultants-npm-products/ehven-starlight-area-cloudflare-access-controller) - Roster authorization for independent protected areas, with Cloudflare Access and Starlight integrations. ⚠️
+- [astro-project-site](https://github.com/pavelpascari/astro-project-site) - An Astro integration for open-source project sites: landing page, Starlight docs that mount your markdown folder, live examples, a gallery, static apps served…
+- [@ctcstack/ctcdocs](https://github.com/ctcstack/ctcdocs) - The CTCDocs site: an Astro/Starlight preset, component overrides, injected routes, styles, and the browser suite a project runs. ⚠️
 
 ### More plugins
 
+- [@astrokjs/astro](https://github.com/f1b0-gh/astrok) - Configurable OKF publication for Astro with optional Starlight presentation.
+- [astro-loupe](https://github.com/nerd-sniped/astro-loupe) - Show a KiCad board on an Astro site as linked schematic, PCB, 3D and BOM views: an integration that builds your KiCad projects into static board packages…
+- [@mano8/astro-prompt-m8](https://github.com/mano8/astro-prompt-m8) - Astro integration and headless client for prompt-engine-m8. ⚠️
+- [autocatalog-docs-astro](https://github.com/jagreehal/autocatalog) - Starlight plugin that reads every repository's docs/ instead of one src/content/docs, and publishes markdown twins and llms.txt alongside.
+- [coherent-docs-theme](https://github.com/CoherentLabs/frontend-tools) - Theme for all the coherent documentations.
 - [starlight-copy-button](https://github.com/dionysuzx/starlight-copy-button) - Copy full docs page Markdown with a polished button in the page title. 📘
 - [create-starlight-cms](https://github.com/KobayashiRui/cloudflare-starlight-cms) - Create a self-hosted Astro Starlight documentation CMS for Cloudflare Workers.
+- [@develsdue/deciduous](https://npmx.dev/package/@develsdue/deciduous) - The default look, the themes, and the docs site components of the Agile Agent Template, as a Starlight plugin.
+- [@cheeselord/design](https://github.com/paulnsorensen/cheeselord-design) - Shared visual system for Cheese Lord projects. ⚠️
+- [@stainless-api/docs](https://github.com/stainless/docs-platform) - REST API, SDK, and narrative docs that automatically stay in sync with your actual API. Built on Astro.
+- [@silarhi/docs-kit](https://github.com/silarhi/docs-kit) - Shared Starlight preset for the documentation of SILARHI open-source packages.
+- [@syntax-syllogism/docs-theme](https://github.com/Syntax-Syllogism/docs-theme) - Shared Syntax & Syllogism Starlight theme.
+- [@theholocron/docs-theme](https://github.com/theholocron/holocron) - Starlight plugin providing the shared docs theme.
+- [@elcoosp/docs-toolkit](https://github.com/elcoosp/docs-toolkit) - Shared OG image generation, docs config helper, and QA tooling for Starlight sites.
 - [starlight-dot-md](https://github.com/morinokami/starlight-dot-md) - A Starlight plugin that exposes raw markdown files at .md URLs.
 - [starlight-fullview-mode](https://github.com/WindMillCode/starlight-fullview-mode) - Collapse sidebars and expand content for a fullscreen experience. 📘
 - [starlight-git-contributors](https://github.com/sitapix/starlight-git-contributors) - Starlight plugin that adds per-page contributor lists from local git blame. Host-agnostic (GitHub, GitLab, Codeberg, self-hosted, no remote).
 - [@starlight-importer/github](https://github.com/arnaud-zg/js-packages/tree/HEAD/packages/starlight-importer-github) - Source for starlight-importer: imports a repository's Markdown docs and READMEs into Astro Starlight, links rewritten to site pages.
+- [starlight-github-stats](https://npmx.dev/package/starlight-github-stats) - A Starlight plugin to display GitHub repository statistics (stars, forks, version) in the header. ⚠️
 - [hc-starlight](https://github.com/saif-abdelrazek/hc-starlight) - Astro Starlight theme with Hack Club branding — for building beautiful docs and playgrounds.
+- [@gravionlabs/helix-starlight](https://github.com/GravionLabs/helix) - Theme: the look of the VitePress default theme for Astro Starlight sites, as a Starlight plugin.
 - [starlight-importer](https://github.com/arnaud-zg/js-packages/tree/HEAD/packages/starlight-importer) - Imports Markdown docs written for GitHub into Astro Starlight: titles, summaries, site links, sidebar and edit links, from a source adapter.
+- [@patkepa/kantzen-starlight](https://github.com/patkepa/kantzen-ui) - Kantzen UI theme adapter for Astro Starlight documentation sites. ⚠️
+- [@tonalisk-labs/kit](https://github.com/tonalisk-labs/kit) - The shared base of the tonalisk-labs sites: the E2E harness, the theme, and the rules every repo extends.
+- [@xtandard/kit](https://github.com/xantiagoma/xtandard-kit) - The shared building blocks of the xtandard products: KV storage contract, drivers and conformance suite, auth/authorization, HTTP panel plumbing, framework…
+- [starlight-landing-footer](https://github.com/Ying-Luan/starlight-landing-footer) - Starlight plugin that provides a quick and easy way to define a custom footer on landing pages.
 - [starlight-latest-version](https://github.com/trueberryless/starlight-latest-version) - Starlight plugin to show the latest released version of your package in your documentation.
+- [@highlanderrobotics/magnolia-starlight](https://github.com/HighlanderRobotics/magnolia-ui) - Magnolia UI starlight design system.
 - [@markgrafhq/starlight-markgraf](https://github.com/markgrafhq/starlight-markgraf) - Starlight/Astro integration for embedding markgraf animations. Transforms \`\`\`markgraf fenced code blocks into a live player and exposes a component.
+- [starlight-material-theme](https://github.com/t128n/starlight-material-theme) - Material Design 2 theme for Astro Starlight.
 - [mkdocs-material-to-starlight](https://github.com/sitapix/mkdocs-material-to-starlight) - Migrate MkDocs Material sites to Astro Starlight in one command. Maps pages, plugins, sidebar, redirects, and i18n; reports anything left over with file:line…
+- [starlight-nutshell](https://github.com/J-Klakus/nutshell-plugin) - Make expandable explanations using nutshell.js.
+- [@logfox/oss-docs](https://github.com/logfoxai/oss-docs) - Shared Starlight theme for Logfox open-source project sites. ⚠️
 - [starlight-page-actions](https://github.com/dlcastillop/starlight-page-actions) - Adds page action buttons to your documentation. 📘
 - [starlight-page-history](https://github.com/alessandroros/starlight-page-history) - 🕰️ Show every version of a Starlight page and what changed, paragraph by paragraph, built from your Git history.
+- [starlight-plandalf](https://github.com/plandalf/starlight-plandalf) - Add a Plandalf buy button, an embedded checkout or a deadline timer to MDX and Markdoc pages. 📘
+- [starlight-plugin-github-issue](https://npmx.dev/package/starlight-plugin-github-issue) - Starlight plugin.
 - [starlight-plugin-icons](https://github.com/Rettend/starlight-plugin-icons) - Add icons to Astro Starlight: sidebar, codeblocks, filetree. 📘
 - [@dagilleland/starlight-plugin-layouts](https://github.com/dagilleland/starlight-layouts/tree/HEAD/packages/starlight-plugin-layouts) - Starlight plugin that bundles all four Starlight Layouts packages and registers their component overrides automatically — no override files to create.
+- [@distroops/starlight-preset](https://npmx.dev/package/@distroops/starlight-preset) - Shared Starlight presets for DistroOps documentation sites. ⚠️
 - [starlight-reading-time](https://github.com/fengyiqicoder/starlight-reading-time) - Reading time and last-updated date under every Starlight page title, plus a note on pages that have not been updated in a long time. Handles Chinese, Japanese…
+- [starlight-share-actions](https://github.com/xianmi-lib/starlight-share-actions) - Starlight share plugin: a share menu under the page title (native share, X/Facebook/LINE/Weibo intents, copy link) plus a selection-to-image share card…
+- [starlight-share-highlight](https://github.com/fengyiqicoder/starlight-share-highlight) - Select text in Starlight docs to copy a link that jumps to and highlights exactly that text, or copy it as a quote with a link back. Free, no account, no…
+- [@shaharia-lab/site-kit](https://github.com/shaharia-lab/site-kit) - A themeable Starlight layer for Shaharia Lab open-source project sites: themes, page actions, Markdown twins, llms.txt and Edit on GitHub.
 - [@nebari/starlight](https://github.com/nebari-dev/starlight) - Shared Starlight theme plugin for Nebari documentation sites.
+- [@prompton-dev/starlight](https://github.com/prompton-dev/prompton) - Plugin for Prompton conversational docs. ⚠️
 - [@tenphi/starlight](https://github.com/tenphi/cookbook) - Astro and Starlight renderer for Cookbook.
+- [@lensmap/starlight](https://github.com/nicodoggie/lensmap) - Experimental portable Lensmap Starlight viewer and inspector composition. ⚠️
 - [@astrojs/starlight-tailwind](https://github.com/withastro/starlight/tree/HEAD/packages/tailwind) - Tailwind CSS plugin for the Starlight documentation theme for Astro.
+- [@ocx-sh/theme](https://github.com/ocx-sh/website) - Shared tokens, base styles, navigation and Starlight plugin for the ocx.sh sites. ⚠️
+- [@tinyrack/themes](https://github.com/tinyrack-net/design) - Design-system tokens and theme adapters for Mantine, daisyUI, Tailwind CSS, and Astro Starlight.
+- [toolbeam-docs-theme](https://npmx.dev/package/toolbeam-docs-theme) ⚠️
+- [@emmanueldemey/training-kit](https://github.com/EmmanuelDemey/training-kit) - Builds a training from a folder of numbered slides and a folder of numbered workshops: a Slidev deck, a Starlight workshops site with an online editor, PDFs… ⚠️
+- [@bboxsys/ui](https://github.com/bboxsys/platform) - Shared Vue UI kit for apps built on the bboxsys platform: theme stylesheet and theme helpers, session store and login card for the platform admin server, admin…
+- [@crispkit/ui](https://npmx.dev/package/@crispkit/ui) - The CRISP frame as components: three headers, one footer, the two controls and the knowledge base's navigation — structure and behaviour, with the brand in…
 - [starlight-ui-tweaks](https://github.com/dlcastillop/starlight-ui-tweaks) - Extends core UI components with custom navigation links, ads, marketing footers, and a cleaner theme toggle. 📘
 - [starlight-view-modes](https://github.com/trueberryless/starlight-view-modes) - Add different view mode capabilities to your documentation website. 📘
 - [starlight-violet](https://github.com/Mariatta/starlight-violet) - Violet: a Starlight plugin for architecture notes, plans and decisions that live beside the code, read in place and checked against their front matter. ⚠️
@@ -190,14 +271,17 @@ This list is automatically updated every week with the latest plugins, themes, t
 ## Themes
 
 - [Catppuccin for Starlight](https://starlight.catppuccin.com) - Soothing pastel theme for Starlight. 📘
+- [docs-theme](https://github.com/f5-sales-demo/docs-theme) ⚠️
+- [@xberg-io/docs-theme](https://github.com/xberg-io/docs-theme) - Shared Astro Starlight theme for xberg.io documentation sites.
+- [@pulzr/docs-theme](https://github.com/pulzar-net/docs-theme) - The shared Starlight theme, components and starter for every Pulzr docs site: the open-source projects' and the Pulzr app's.
 - [Dracula for Starlight](https://wasi-master.github.io/dracula-for-starlight) - The classic Dracula palette, with Alucard as its light variant. 📘
 - [Exquisitus](https://starlight-theme-exquisitus.aka-300.workers.dev) - A Starlight theme that blends readability and beauty without compromising on either. 📘
+- [i-cant-believe-its-not-vitepress](https://github.com/KTibow/i-cant-believe-its-not-vitepress) - A Starlight theme that looks and lays out like VitePress — sidebar, content and table of contents kept together in one centred column.
 - [Ion](https://louisescher.github.io/starlight-ion-theme) - A sleek, modern theme for Starlight. 📘 ⚠️
 - [Large Print](https://xianmi.co/starlight) - Elder-friendly reading theme: large serif type, a reader font-size control, warm dark mode, and optional self-hosted CJK webfonts. 📘
 - [@n0ctanedev/starlight-n0ct](https://github.com/n0ctanedev/starlight-n0ct) - A polished Astro Starlight theme and toolkit with contextual search, reusable components, PWA integrations, and a project installer.
 - [@nu-appdev/northwestern-starlight-theme](https://github.com/NIT-Administrative-Systems/northwestern-starlight-theme) - A Northwestern-branded theme for Astro Starlight.
 - [@grove-dev/starlight](https://github.com/tortuvshin/grove) - Grove's theme for Starlight (the Astro native documentation site generator).
-- [@nyxwire/starlight](https://github.com/fmauNeko/nyxwire) - Nyxwire's Starlight theme: every docs surface, the code blocks and the flavor switch in Nyxwire's identity.
 - [Starlight Black](https://starlight-theme-black.vercel.app) - Starlight theme inspired by shadcn docs. 📘
 - [Starlight Celestia](https://starlight-theme-celestia.devxy.codefloe.page) - A clean, modern theme with seamless sidebars and warm accents. 📘
 - [Starlight Flexoki](https://delucis.github.io/starlight-theme-flexoki) - A warm and friendly theme based on the Flexoki color palette. 📘
@@ -217,22 +301,36 @@ This list is automatically updated every week with the latest plugins, themes, t
 - [Starlight Six](https://six-tech.github.io/Six.StarlightTheme) - Clean and modern Astro.js Starlight theme by Six Technology. 📘
 - [Starlight Terminal](https://madlinux7.github.io/starlight-theme-terminal) - A customized Astro Starlight theme combining modern and retro elements. 📘
 - [Starlight Vintage](https://starlight-theme-vintage.netlify.app) - Starlight theme heavily inspired by the timeless design of the legacy Astro documentation. 📘
+- [static-bloom](https://github.com/fmauNeko/static-bloom) - Neon design system for OPEN//77 servers: palette, plain CSS, Tailwind v4 theme, Vue 3 components, Astro and Starlight.
 - [@openscript-ch/starlight-theme](https://github.com/openscript-ch/starlight-theme) - Of openscript Ltd.
 - [@bogoware/starlight-theme](https://github.com/bogoware/starlight-theme) - Bogoware brand identity theme for Astro Starlight documentation sites.
 - [@ozzylabs/starlight-theme](https://github.com/ozzy-labs/starlight-theme) - Shared Starlight docs theme. ⚠️
 - [@psa-department-of-engineering/starlight-theme](https://github.com/PSA-Department-of-Engineering/csd-library/tree/HEAD/starlight-theme) - PSA Molten Dark/Light documentation palettes and a token-based Mermaid contrast layer, consumed through Starlight customCss.
+- [@abstractdata/starlight-theme](https://github.com/Abstract-Data/abstract-data-doc-theme) - Abstract Data Documentation Theme — the branded docs system Abstract Data uses across client projects. Built on Astro Starlight. HUD and Calm surfaces, light… ⚠️
+- [@aleph-garden/starlight-theme](https://github.com/aleph-garden/www) - The Aleph Garden theme for Starlight: tokens, faces, the project switcher and the site footer.
+- [@almasix/starlight-theme](https://github.com/almasix-dev/starlight-theme) - Almasix Starlight docs theme — cream paper, gruvbox code, GitHub chip, breadcrumb prev/next. ⚠️
 - [@yielded/starlight-theme](https://github.com/yielded-dev/site) - Shared Starlight theme, library switcher, link previews, and Markdown helpers for yielded.dev docs.
+- [@team581/starlight-theme](https://github.com/team581/starlight-theme) - Team 581's Starlight theme with maroon palettes and Source Sans 3 headings.
 - [@avurasoft/starlight-theme](https://github.com/AvuraSoft/starlight-theme) - The shared AvuraSoft look for Starlight documentation sites.
 - [@kurvball/starlight-theme](https://github.com/kurvball/brand) - Kurvball's brand for the Starlight docs of its open-source projects: colours, type, code blocks, and each project's mark and version in the header.
 - [starlight-theme-apple](https://github.com/acsandmann/starlight-theme-apple) - An Apple Developer Documentation-inspired theme for Astro Starlight.
+- [starlight-theme-bejamas](https://github.com/bejamas/ui) - A Starlight theme using bejamas/ui. ⚠️
+- [@hecatron/starlight-theme-black](https://github.com/htronic-web/starlight-theme-black) - Starlight theme inspired by Shadcn docs - modified.
+- [@hecatron/starlight-theme-black-category](https://github.com/htronic-web/starlight-theme-black-category) - Starlight theme inspired by Shadcn docs - modified for catagory sidebar.
+- [starlight-theme-celestia](https://github.com/devxygmbh/starlight-theme-celestia) - A clean, modern theme for Astro Starlight.
+- [starlight-theme-destyler](https://github.com/destyler/theme) - Starlight theme inspired by Destyler.
 - [starlight-theme-mdbook](https://github.com/2u841r/starlight-theme-mdbook) - Starlight theme that looks and feels like rust-lang's mdBook — layout, chrome, and 4 built-in color schemes plus 2 bonus daisyUI-ported themes.
 - [@multitheftauto/starlight-theme-mtasa](https://github.com/multitheftauto/starlight-theme-mtasa) - Starlight theme for Multi Theft Auto.
 - [starlight-theme-nextra](https://github.com/databk/starlight-theme-nextra) - Bring the polished Nextra docs experience to Astro Starlight — beautiful UI components, \_meta file compatibility, and Nextra-style code blocks, callouts, tabs…
+- [starlight-theme-template](https://npmx.dev/package/starlight-theme-template) ⚠️
+- [@knowledge-forge-ai/starlight-theme-terminal-nova](https://github.com/Knowledge-Forge-AI/starlight-theme-terminal-nova) - Independent Terminal Nova documentation theme; Forge Console 0.4.0 design. ⚠️
+- [starlight-theme-trimble](https://npmx.dev/package/starlight-theme-trimble) - A custom Astro Starlight theme for Trimble Inc. documentation. ⚠️
 - [@myerscode/starlight-theme-yeti](https://github.com/myerscode/starlight-theme-yeti) - A clean, modern Starlight theme with Tailwind CSS styling, icon support, and collapsible linked sidebar groups.
 - [starlight-warcraft](https://github.com/Braden1996/starlight-warcraft) - A fantasy, Warcraft-inspired theme for Starlight, with React components forked from warcraftcn/ui.
 
 ## Tools & integrations
 
+- [@omni-stove/adrs](https://npmx.dev/package/@omni-stove/adrs) - アーキテクチャ決定記録（Architecture Decision Records）を管理・公開するためのリポジトリです。 Astro + Starlightを使用してドキュメントサイトとして公開されています.
 - [astro-archify](https://github.com/joesaby/astro-archify) - Build-time render Archify system diagrams from JSON IR code blocks. Works with standalone Astro and Starlight. 📘
 - [astro-contributors](https://github.com/trueberryless/astro-contributors) - Display a list of all contributors to your project. 📘
 - [astro-d2](https://github.com/HiDeoo/astro-d2) - Transform D2 Markdown code blocks into diagrams. 📘
@@ -241,20 +339,29 @@ This list is automatically updated every week with the latest plugins, themes, t
 - [astro-plantuml](https://github.com/joesaby/astro-plantuml) - Render PlantUML content in Markdown code blocks. 📘
 - [Axiom Studio for Starlight](https://github.com/pixelizing/axiom-studio-for-starlight) - A local-first browser editor for editing Markdown and MDX pages, managing frontmatter, and previewing Starlight docs without touching raw files. 📘
 - [contentisland-cli](https://docs.contentisland.net/templates/starlight) - Connect and sync your Starlight project to Content Island Headless CMS to edit and manage your documentation. 📘
+- [@treeseed/core](https://github.com/treeseed-ai/core) - Treeseed web framework package for Astro/Starlight site runtimes.
 - [cudoc-starlight](https://cudoment.github.io/cudoc/docs/starlight.html) - Embed sections of one page in another and check links across your docs, in plain Markdown, with optional PDF and Word export. 📘
 - [starlight-file-explorer](https://github.com/HiDeoo/starlight-file-explorer) - Explore and document files and folders in your Starlight site with an interactive file explorer. 📘
+- [huellup](https://github.com/Arshdeep54/huell) - Author, validate, and preview Huell-format docs (docs.json + .mdx) — plus an MCP server so AI agents can write them correctly.
 - [starlight-i18n](https://github.com/HiDeoo/starlight-i18n) - Visual Studio Code extension to help translate Starlight pages. 📘
+- [in-ctrl](https://github.com/gajop/in-ctrl) - Docs you stay in control of: architecture, deployment and sequence diagrams from YAML (React Flow + ELK, real product icons), a docs site from your Markdown…
+- [lantern-docs](https://github.com/moseschmiedel/lantern) - Documentation sites for Mojo projects: authored guides, a generated API reference, and versioned GitHub Pages deploys.
 - [starlight-links](https://github.com/HiDeoo/starlight-links) - Visual Studio Code extension providing IntelliSense for Starlight Markdown and MDX content links. 📘
 - [manuscrio-pdf](https://manuscrio.com/docs/frameworks/starlight) - Export a Starlight build directory to PDF documents offline, with no running server. 📘
+- [@astro-tools/mdocs](https://github.com/wishrd/astro-tools) - CLI for generating a documentation website from markdown files of the execution directory using Astro Starlight under the hood.
 - [notion-to-astro](https://github.com/val-town/notion-to-astro) - Convert Notion exports to Astro Starlight docs. 📘
 - [starlight-package-managers](https://github.com/HiDeoo/starlight-package-managers) - Quickly display npm related commands for multiple package managers. 📘
 - [@hideoo/starlight-plugin](https://github.com/HiDeoo/generator-starlight-plugin) - A generator to quickly scaffold Starlight plugins. 📘
+- [@purview-dev/pm-docs-site](https://github.com/purview-dev/pm-skills) - A local, searchable project site for pm-skills: the board, roadmap, milestones, features, log, and risks from pm-export's planning.json, with the repository's…
+- [research-kit](https://github.com/Wang-Ji20/research-kit) - Reusable parts for small sites on Cloudflare Workers or Node: a login gate, a Node host for Web handlers, text files with versions, a private Hugging Face…
 - [starlight-save-file-component](https://github.com/trueberryless/starlight-save-file-component) - Quickly display a link to some download asset on your Starlight site. 📘
 - [@ratiu5/starlight-search-cli](https://github.com/RATIU5/webgpu-llm)
 - [starlight-showcases](https://github.com/HiDeoo/starlight-showcases) - Set of Starlight components to author showcase pages. 📘
 - [starlight-sidebar-topics-dropdown](https://github.com/trueberryless/starlight-sidebar-topics-dropdown) - Split your docs page into multiple subpages and switch between them with a dropdown menu in the sidebar. 📘
+- [@statewalker/site-astro](https://github.com/statewalker/statewalker-knowledge) - Builds a project's site folder (site.json and Markdown) into a static site with Astro + Starlight, under the site's own design.
 - [Starlight Visual Customizer](https://github.com/prisant-labs/starlight-visual-customizer) - A browser-based theme editor: restyle colors, typography, layout and components on live Starlight pages, then export a custom CSS file. 📘
 - [starlight-to-pdf](https://github.com/Linkerin/starlight-to-pdf) - A CLI tool to convert Starlight websites into PDF files. 📘
+- [upcontent](https://github.com/lumamontes/upcontent) - Build beautiful, searchable documentation portals with Astro and Starlight from the Markdown repository you already have.
 - [Zeku](https://zeku.dev) - A desktop writing app for Astro sites with live preview and Starlight support. Paid, with a 14-day free trial. 📘
 
 ## Showcase
