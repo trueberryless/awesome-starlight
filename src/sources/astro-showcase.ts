@@ -10,8 +10,16 @@ export const astroShowcase = gitFiles({
     [...files.values()]
       .map((text): ShowcaseSite => parse(text))
       .filter(({ categories }) => categories?.includes("starlight"))
-      .map(({ title, url }) => ({ title, url })),
+      .map(({ title, url }) => ({ title, url: toCurrentUrl(url) })),
 });
+
+// astro.build still lists these sites under a domain that only redirects.
+function toCurrentUrl(url: string) {
+  return url.replace(
+    /^https:\/\/(starlight-[\w-]+)\.trueberryless\.org\/?$/,
+    "https://$1.netlify.app"
+  );
+}
 
 interface ShowcaseSite {
   categories?: string[];

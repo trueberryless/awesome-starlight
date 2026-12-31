@@ -29,7 +29,7 @@ This list is automatically updated every week with the latest plugins, themes, t
   - [More plugins](#more-plugins) (58)
 - [Themes](#themes) (57)
 - [Tools & integrations](#tools--integrations) (33)
-- [Showcase](#showcase) (422)
+- [Showcase](#showcase) (414)
 - [Recipes & guides](#recipes--guides) (46)
   - [Official documentation](#official-documentation) (18)
   - [Community channels](#community-channels) (3)
@@ -685,14 +685,6 @@ This list is automatically updated every week with the latest plugins, themes, t
 - [splitby](https://serenacula.github.io/splitby)
 - [SST Ion](https://ion.sst.dev) 📘
 - [STACKIT Docs](https://docs.stackit.cloud) 📘
-- [Starlight Cooler Credit](https://starlight-cooler-credit.trueberryless.org)
-- [Starlight Next.js](https://starlight-theme-next.trueberryless.org)
-- [Starlight Recipes](https://starlight-recipes.trueberryless.org)
-- [Starlight Rosé Pine](https://starlight-theme-rose-pine.trueberryless.org)
-- [Starlight Save File Component | Starlight Save File Component](https://starlight-save-file-component.trueberryless.org)
-- [Starlight Sidebar Swipe](https://starlight-sidebar-swipe.trueberryless.org)
-- [Starlight Sidebar Topics Dropdown](https://starlight-sidebar-topics-dropdown.trueberryless.org)
-- [Starlight View Modes](https://starlight-view-modes.trueberryless.org)
 - [Start Learning Korean | To Learn Korean](https://tolearnkorean.com)
 - [state watcher](https://letsar.github.io/state_watcher)
 - [Stellar JS SDK (js-stellar-sdk) | @stellar/stellar-sdk](https://stellar.github.io/js-stellar-sdk)
