@@ -486,7 +486,8 @@
     "aliases": [
       "npm:starlight-recipes",
       "url:github.com/trueberryless-org/starlight-recipes",
-      "url:github.com/trueberryless/starlight-recipes"
+      "url:github.com/trueberryless/starlight-recipes",
+      "url:starlight-recipes.netlify.app"
     ],
     "title": "starlight-recipes",
     "url": "https://github.com/trueberryless/starlight-recipes",
@@ -4183,7 +4184,8 @@
     "id": "gh:809811743",
     "aliases": [
       "npm:starlight-view-modes",
-      "url:github.com/trueberryless/starlight-view-modes"
+      "url:github.com/trueberryless/starlight-view-modes",
+      "url:starlight-view-modes.netlify.app"
     ],
     "title": "starlight-view-modes",
     "url": "https://github.com/trueberryless/starlight-view-modes",
@@ -4396,7 +4398,8 @@
     "aliases": [
       "npm:starlight-sidebar-topics-dropdown",
       "url:github.com/trueberryless-org/starlight-sidebar-topics-dropdown",
-      "url:github.com/trueberryless/starlight-sidebar-topics-dropdown"
+      "url:github.com/trueberryless/starlight-sidebar-topics-dropdown",
+      "url:starlight-sidebar-topics-dropdown.netlify.app"
     ],
     "title": "starlight-sidebar-topics-dropdown",
     "url": "https://github.com/trueberryless/starlight-sidebar-topics-dropdown",
@@ -4489,7 +4492,8 @@
     "aliases": [
       "npm:starlight-cooler-credit",
       "url:github.com/trueberryless-org/starlight-cooler-credit",
-      "url:github.com/trueberryless/starlight-cooler-credit"
+      "url:github.com/trueberryless/starlight-cooler-credit",
+      "url:starlight-cooler-credit.netlify.app"
     ],
     "title": "starlight-cooler-credit",
     "url": "https://github.com/trueberryless/starlight-cooler-credit",
@@ -4622,7 +4626,8 @@
     "aliases": [
       "npm:starlight-sidebar-swipe",
       "url:github.com/trueberryless-org/starlight-sidebar-swipe",
-      "url:github.com/trueberryless/starlight-sidebar-swipe"
+      "url:github.com/trueberryless/starlight-sidebar-swipe",
+      "url:starlight-sidebar-swipe.netlify.app"
     ],
     "title": "starlight-sidebar-swipe",
     "url": "https://github.com/trueberryless/starlight-sidebar-swipe",
@@ -4818,7 +4823,8 @@
     "aliases": [
       "npm:starlight-save-file-component",
       "url:github.com/trueberryless-org/starlight-save-file-component",
-      "url:github.com/trueberryless/starlight-save-file-component"
+      "url:github.com/trueberryless/starlight-save-file-component",
+      "url:starlight-save-file-component.netlify.app"
     ],
     "title": "starlight-save-file-component",
     "url": "https://github.com/trueberryless/starlight-save-file-component",
@@ -10934,19 +10940,6 @@
     }
   },
   {
-    "id": "url:starlight-cooler-credit.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight Cooler Credit",
-    "url": "https://starlight-cooler-credit.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
     "id": "url:starlight-examples.netlify.app",
     "aliases": [],
     "title": "Starlight Examples",
@@ -10956,58 +10949,6 @@
     "flags": [
       "docs"
     ],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:starlight-recipes.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight Recipes",
-    "url": "https://starlight-recipes.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:starlight-save-file-component.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight Save File Component | Starlight Save File Component",
-    "url": "https://starlight-save-file-component.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:starlight-sidebar-swipe.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight Sidebar Swipe",
-    "url": "https://starlight-sidebar-swipe.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:starlight-sidebar-topics-dropdown.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight Sidebar Topics Dropdown",
-    "url": "https://starlight-sidebar-topics-dropdown.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
     "status": "listed",
     "since": {
       "listed": "2026-12-22"
@@ -11038,45 +10979,6 @@
     "flags": [
       "docs"
     ],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:starlight-theme-next.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight Next.js",
-    "url": "https://starlight-theme-next.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:starlight-theme-rose-pine.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight Rosé Pine",
-    "url": "https://starlight-theme-rose-pine.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
-    "status": "listed",
-    "since": {
-      "listed": "2026-12-22"
-    }
-  },
-  {
-    "id": "url:starlight-view-modes.trueberryless.org",
-    "aliases": [],
-    "title": "Starlight View Modes",
-    "url": "https://starlight-view-modes.trueberryless.org",
-    "description": "",
-    "section": "showcase",
-    "flags": [],
     "status": "listed",
     "since": {
       "listed": "2026-12-22"
